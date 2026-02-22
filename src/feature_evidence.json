@@ -1,0 +1,262 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-home-page-featuring-the-headline-industrial-air-compressor-service-experts-company-overview-introducing-kps-services-equipment-as-an-industrial-air-compressor-service-and-spare-parts-provider-highlighting-10-years-of-experience-in-air-end-repair-overhauling-and-amc-services-and-target-clients-including-cement-plants-chemical-plants-sortex-plants-and-manufacturing-industries",
+      "featureTitle": "Create a Home page featuring the headline 'Industrial Air Compressor Service Experts', company overview introducing KPS SERVICES & EQUIPMENT as an industrial air compressor service and spare parts provider, highlighting 10+ years of experience in air end repair, overhauling and AMC services, and target clients including cement plants, chemical plants, sortex plants, and manufacturing industries",
+      "files": [
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-17"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-about-us-page-showcasing-company-name-kps-services-equipment-location-ajmer-rajasthan-india-business-type-as-industrial-air-compressor-service-and-spare-parts-provider-10-years-of-experience-and-expertise-in-serving-cement-chemical-sortex-and-manufacturing-industries",
+      "featureTitle": "Create an About Us page showcasing company name KPS SERVICES & EQUIPMENT, location Ajmer, Rajasthan, India, business type as industrial air compressor service and spare parts provider, 10+ years of experience, and expertise in serving cement, chemical, sortex, and manufacturing industries",
+      "files": [
+        "frontend/src/pages/AboutUsPage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-18"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-services-page-listing-the-five-main-service-offerings-annual-maintenance-contract-amc-air-end-repair-overhauling-compressor-breakdown-service-preventive-maintenance-supervision-and-spare-parts-supply",
+      "featureTitle": "Create a Services page listing the five main service offerings: Annual Maintenance Contract (AMC), Air End Repair & Overhauling, Compressor Breakdown Service, Preventive Maintenance Supervision, and Spare Parts Supply",
+      "files": [
+        "frontend/src/pages/ServicesPage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-19"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-dedicated-amc-services-page-with-detailed-information-about-annual-maintenance-contract-offerings",
+      "featureTitle": "Create a dedicated AMC Services page with detailed information about Annual Maintenance Contract offerings",
+      "files": [
+        "frontend/src/pages/AMCServicesPage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-20"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-filters-spare-parts-page-showcasing-industrial-compressor-filters-and-consumables-supply-clearly-mentioning-oem-quality-products-including-air-filter-oil-filter-separator-and-oil-line-filter-highlighting-high-performance-long-life-reliable-quality-and-competitive-pricing-suitable-for-atlas-copco-elgi-ir-and-other-major-brands",
+      "featureTitle": "Create a Filters & Spare Parts page showcasing industrial compressor filters and consumables supply, clearly mentioning OEM quality products including air filter, oil filter, separator, and oil line filter, highlighting high performance, long life, reliable quality, and competitive pricing, suitable for Atlas Copco, ELGi, IR, and other major brands",
+      "files": [
+        "frontend/src/pages/FiltersSparePartsPage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-21"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-air-dryer-services-page-for-refrigerated-air-dryer-and-dryer-service-mentioning-professional-dryer-service-team-installation-support-maintenance-and-troubleshooting-moisture-control-solutions-and-reliable-technical-support",
+      "featureTitle": "Create an Air Dryer Services page for refrigerated air dryer and dryer service, mentioning professional dryer service team, installation support, maintenance and troubleshooting, moisture control solutions, and reliable technical support",
+      "files": [
+        "frontend/src/pages/AirDryerServicesPage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-22"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-contact-us-page-displaying-location-ajmer-rajasthan-india-contact-phone-91-7877878972-email-mukesh-rathore1004-gmail-com-and-an-inquiry-form-for-customer-inquiries",
+      "featureTitle": "Create a Contact Us page displaying location Ajmer, Rajasthan, India, contact phone +91 7877878972, email mukesh.rathore1004@gmail.com, and an inquiry form for customer inquiries",
+      "files": [
+        "frontend/src/pages/ContactUsPage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-23"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-multi-page-navigation-enabling-access-to-all-seven-pages-home-about-us-services-amc-services-filters-spare-parts-air-dryer-services-and-contact-us",
+      "featureTitle": "Implement multi-page navigation enabling access to all seven pages: Home, About Us, Services, AMC Services, Filters & Spare Parts, Air Dryer Services, and Contact Us",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/CorporateHeader.tsx",
+        "frontend/src/components/CorporateLayout.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-24"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-whatsapp-contact-button-enabling-instant-communication-with-the-company-at-phone-number-91-7877878972",
+      "featureTitle": "Add a WhatsApp contact button enabling instant communication with the company at phone number +91 7877878972",
+      "files": [
+        "frontend/src/components/CorporateLayout.tsx",
+        "frontend/src/components/WhatsAppButton.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-25"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-call-button-for-direct-phone-contact-to-91-7877878972",
+      "featureTitle": "Add a call button for direct phone contact to +91 7877878972",
+      "files": [
+        "frontend/src/components/CallButton.tsx",
+        "frontend/src/components/CorporateLayout.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-26"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-clean-professional-industrial-corporate-design-theme-with-white-and-dark-blue-color-scheme-modern-layout-trust-building-aesthetics-and-no-flashy-animations-throughout-the-entire-website",
+      "featureTitle": "Apply a clean, professional industrial corporate design theme with white and dark blue color scheme, modern layout, trust-building aesthetics, and no flashy animations throughout the entire website",
+      "files": [
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-27"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-ensure-the-entire-website-is-mobile-optimized-with-responsive-design-for-all-screen-sizes",
+      "featureTitle": "Ensure the entire website is mobile optimized with responsive design for all screen sizes",
+      "files": [
+        "frontend/src/components/CorporateHeader.tsx",
+        "frontend/src/pages/ContactUsPage.tsx",
+        "frontend/src/pages/HomePage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-28"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-seo-friendly-structure-with-proper-meta-tags-headings-hierarchy-and-semantic-html-throughout-the-website",
+      "featureTitle": "Implement SEO-friendly structure with proper meta tags, headings hierarchy, and semantic HTML throughout the website",
+      "files": [
+        "frontend/index.html",
+        "frontend/src/pages/AboutUsPage.tsx",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/src/pages/ServicesPage.tsx"
+      ],
+      "components": [
+        "blob-storage@4.0.0",
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-29"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Professional corporate website for KPS Services & Equipment, an industrial air compressor service and spare parts provider based in Ajmer, Rajasthan, India. The website showcases 10+ years of experience in air end repair, overhauling, and AMC services targeting cement, chemical, sortex, and manufacturing plants. Key features include multi-page navigation, services showcase, filters/consumables supply information, refrigerated air dryer services, contact forms, and WhatsApp/call buttons.",
+  "architectural_notes": [
+    "Multi-page website with navigation between 7 distinct pages",
+    "White and dark blue industrial corporate color theme",
+    "Mobile-first responsive design",
+    "SEO-optimized page structure",
+    "Contact integration: WhatsApp button, call button, inquiry form",
+    "Professional trust-building layout without animations"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Professional industrial air compressor photograph for hero section, clean industrial background, high quality (hero-compressor.dim_1920x800.png)\n- Industrial facility interior showing compressor equipment in operation, modern industrial setting (facility-interior.dim_1200x600.png)\n- Close-up photograph of air compressor filters and spare parts, professional product photography style (filters-products.dim_800x600.png)\n- Refrigerated air dryer unit photograph, modern industrial equipment on white background (air-dryer-unit.dim_800x600.png)\n- Industrial service team icon illustration, professional corporate style with dark blue accent (service-team-icon.dim_200x200.png)\n- Maintenance tools and equipment icon illustration, industrial style with dark blue (maintenance-icon.dim_200x200.png)\n- Spare parts icon illustration, gear and components design in dark blue (spare-parts-icon.dim_200x200.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-customer-information-form-with-input-fields-for-customer-name-plant-site-address-contact-person-name-mobile-number-email-id-and-service-date-auto-populated-with-current-timestamp",
+      "title": "Create a customer information form with input fields for Customer Name, Plant/Site Address, Contact Person Name, Mobile Number, Email ID, and Service Date (auto-populated with current timestamp)",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-equipment-details-form-with-fields-for-compressor-make-model-number-serial-number-loading-hours-and-running-hours",
+      "title": "Create an equipment details form with fields for Compressor Make, Model Number, Serial Number, Loading Hours, and Running Hours",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-service-documentation-section-with-text-areas-for-nature-of-service-and-work-execution-report-work-done-remarks",
+      "title": "Create a service documentation section with text areas for Nature of Service and Work Execution Report (work done/remarks)",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-spare-parts-material-consumed-table-with-columns-for-part-name-quantity-and-remarks-allowing-dynamic-addition-and-removal-of-rows",
+      "title": "Create a spare parts/material consumed table with columns for Part Name, Quantity, and Remarks, allowing dynamic addition and removal of rows",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-observation-and-recommendations-section-with-a-text-area-for-future-maintenance-suggestions",
+      "title": "Create an observation and recommendations section with a text area for future maintenance suggestions",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-a-declaration-section-with-the-certification-text-this-is-to-certify-that-the-above-service-activity-has-been-completed-as-per-machine-condition-and-site-requirements-the-equipment-was-checked-and-handed-over-in-satisfactory-working-condition-unless-otherwise-mentioned",
+      "title": "Display a declaration section with the certification text: 'This is to certify that the above service activity has been completed as per machine condition and site requirements. The equipment was checked and handed over in satisfactory working condition (unless otherwise mentioned).'",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-signature-capture-functionality-for-both-service-engineer-and-customer-authorized-signatory-with-photo-upload-capability-for-signature-images",
+      "title": "Create signature capture functionality for both Service Engineer and Customer/Authorized Signatory with photo upload capability for signature images",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-company-branding-header-with-kps-services-and-equipment-title-tagline-industrial-air-compressor-specialist-services-list-air-end-repair-overhauling-amc-breakdown-service-contact-phone-91-7877878972-and-email-mukesh-rathore1004-gmail-com",
+      "title": "Display company branding header with 'KPS SERVICES AND EQUIPMENT' title, tagline 'Industrial Air Compressor Specialist', services list 'Air End Repair | Overhauling | AMC | Breakdown Service', contact phone '+91 7877878972', and email 'mukesh.rathore1004@gmail.com'",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-company-highlights-footer-with-10-years-industrial-experience-trusted-in-cement-sortex-chemical-plants-specialist-in-air-end-repair-overhauling-and-multi-brand-expertise",
+      "title": "Display company highlights footer with '10+ Years Industrial Experience', 'Trusted in Cement, Sortex & Chemical Plants', 'Specialist in Air End Repair & Overhauling', and 'Multi-Brand Expertise'",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-service-report-list-view-showing-all-saved-reports-with-key-information-customer-name-service-date-equipment-make-model-and-ability-to-view-full-report-details",
+      "title": "Create a service report list view showing all saved reports with key information (customer name, service date, equipment make/model) and ability to view full report details",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-printable-exportable-view-of-the-service-report-formatted-exactly-as-shown-in-the-template-with-all-sections-company-branding-and-signatures",
+      "title": "Create a printable/exportable view of the service report formatted exactly as shown in the template with all sections, company branding, and signatures",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-professional-industrial-technical-design-theme-with-a-coherent-color-scheme-clean-typography-optimized-for-form-readability-and-structured-layout-that-reflects-the-professional-service-industry-aesthetic-use-colors-appropriate-for-an-industrial-equipment-service-company-avoid-blue-and-purple-unless-specifically-needed-for-branding",
+      "title": "Apply a professional industrial/technical design theme with a coherent color scheme, clean typography optimized for form readability, and structured layout that reflects the professional service industry aesthetic. Use colors appropriate for an industrial equipment service company (avoid blue and purple unless specifically needed for branding)",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-home-page-featuring-the-headline-industrial-air-compressor-service-experts-company-overview-introducing-kps-services-equipment-as-an-industrial-air-compressor-service-and-spare-parts-provider-highlighting-10-years-of-experience-in-air-end-repair-overhauling-and-amc-services-and-target-clients-including-cement-plants-chemical-plants-sortex-plants-and-manufacturing-industries",
+      "title": "Create a Home page featuring the headline 'Industrial Air Compressor Service Experts', company overview introducing KPS SERVICES & EQUIPMENT as an industrial air compressor service and spare parts provider, highlighting 10+ years of experience in air end repair, overhauling and AMC services, and target clients including cement plants, chemical plants, sortex plants, and manufacturing industries",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-us-page-showcasing-company-name-kps-services-equipment-location-ajmer-rajasthan-india-business-type-as-industrial-air-compressor-service-and-spare-parts-provider-10-years-of-experience-and-expertise-in-serving-cement-chemical-sortex-and-manufacturing-industries",
+      "title": "Create an About Us page showcasing company name KPS SERVICES & EQUIPMENT, location Ajmer, Rajasthan, India, business type as industrial air compressor service and spare parts provider, 10+ years of experience, and expertise in serving cement, chemical, sortex, and manufacturing industries",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-page-listing-the-five-main-service-offerings-annual-maintenance-contract-amc-air-end-repair-overhauling-compressor-breakdown-service-preventive-maintenance-supervision-and-spare-parts-supply",
+      "title": "Create a Services page listing the five main service offerings: Annual Maintenance Contract (AMC), Air End Repair & Overhauling, Compressor Breakdown Service, Preventive Maintenance Supervision, and Spare Parts Supply",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-dedicated-amc-services-page-with-detailed-information-about-annual-maintenance-contract-offerings",
+      "title": "Create a dedicated AMC Services page with detailed information about Annual Maintenance Contract offerings",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-filters-spare-parts-page-showcasing-industrial-compressor-filters-and-consumables-supply-clearly-mentioning-oem-quality-products-including-air-filter-oil-filter-separator-and-oil-line-filter-highlighting-high-performance-long-life-reliable-quality-and-competitive-pricing-suitable-for-atlas-copco-elgi-ir-and-other-major-brands",
+      "title": "Create a Filters & Spare Parts page showcasing industrial compressor filters and consumables supply, clearly mentioning OEM quality products including air filter, oil filter, separator, and oil line filter, highlighting high performance, long life, reliable quality, and competitive pricing, suitable for Atlas Copco, ELGi, IR, and other major brands",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-air-dryer-services-page-for-refrigerated-air-dryer-and-dryer-service-mentioning-professional-dryer-service-team-installation-support-maintenance-and-troubleshooting-moisture-control-solutions-and-reliable-technical-support",
+      "title": "Create an Air Dryer Services page for refrigerated air dryer and dryer service, mentioning professional dryer service team, installation support, maintenance and troubleshooting, moisture control solutions, and reliable technical support",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-us-page-displaying-location-ajmer-rajasthan-india-contact-phone-91-7877878972-email-mukesh-rathore1004-gmail-com-and-an-inquiry-form-for-customer-inquiries",
+      "title": "Create a Contact Us page displaying location Ajmer, Rajasthan, India, contact phone +91 7877878972, email mukesh.rathore1004@gmail.com, and an inquiry form for customer inquiries",
+      "reqIds": [
+        "REQ-23"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-multi-page-navigation-enabling-access-to-all-seven-pages-home-about-us-services-amc-services-filters-spare-parts-air-dryer-services-and-contact-us",
+      "title": "Implement multi-page navigation enabling access to all seven pages: Home, About Us, Services, AMC Services, Filters & Spare Parts, Air Dryer Services, and Contact Us",
+      "reqIds": [
+        "REQ-24"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-whatsapp-contact-button-enabling-instant-communication-with-the-company-at-phone-number-91-7877878972",
+      "title": "Add a WhatsApp contact button enabling instant communication with the company at phone number +91 7877878972",
+      "reqIds": [
+        "REQ-25"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-call-button-for-direct-phone-contact-to-91-7877878972",
+      "title": "Add a call button for direct phone contact to +91 7877878972",
+      "reqIds": [
+        "REQ-26"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-clean-professional-industrial-corporate-design-theme-with-white-and-dark-blue-color-scheme-modern-layout-trust-building-aesthetics-and-no-flashy-animations-throughout-the-entire-website",
+      "title": "Apply a clean, professional industrial corporate design theme with white and dark blue color scheme, modern layout, trust-building aesthetics, and no flashy animations throughout the entire website",
+      "reqIds": [
+        "REQ-27"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-ensure-the-entire-website-is-mobile-optimized-with-responsive-design-for-all-screen-sizes",
+      "title": "Ensure the entire website is mobile optimized with responsive design for all screen sizes",
+      "reqIds": [
+        "REQ-28"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-seo-friendly-structure-with-proper-meta-tags-headings-hierarchy-and-semantic-html-throughout-the-website",
+      "title": "Implement SEO-friendly structure with proper meta tags, headings hierarchy, and semantic HTML throughout the website",
+      "reqIds": [
+        "REQ-29"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Customer information form with fields for name, address, contact person, mobile, email, and service date",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Equipment details form capturing compressor make, model number, serial number, loading hours, and running hours",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Service work documentation section for nature of service and work execution report",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Spare parts/material consumed table with part name, quantity, and remarks",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Observation and recommendations section for future maintenance suggestions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-6",
+      "summary": "Declaration section with service completion certification text",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Signature capture for both service engineer and customer with photo upload capability",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Company branding with KPS Services contact information and service highlights",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-18",
+      "summary": "Create backend data model to store service reports with all customer information, equipment details, service documentation, spare parts consumed, observations, declaration, and signature photo URLs",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-19",
+      "summary": "Implement backend function to create and save a new service report with all collected data",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-20",
+      "summary": "Implement backend function to retrieve all saved service reports",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-21",
+      "summary": "Implement backend function to retrieve a single service report by ID",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-22",
+      "summary": "Create Home page with professional headline 'Industrial Air Compressor Service Experts' and company overview",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-23",
+      "summary": "Create About Us page highlighting 10+ years experience, target industries, and company expertise",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-24",
+      "summary": "Create Services page listing main offerings: AMC, Air End Repair/Overhauling, Breakdown Service, Preventive Maintenance, Spare Parts",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-25",
+      "summary": "Create dedicated AMC Services page with Annual Maintenance Contract details",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-26",
+      "summary": "Create Filters & Spare Parts page showcasing OEM quality air filter, oil filter, separator, oil line filter with high performance/long life/competitive pricing highlights for Atlas Copco, ELGi, IR brands",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-27",
+      "summary": "Create Air Dryer Services page for refrigerated air dryer service, installation, maintenance, troubleshooting, and moisture control solutions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-28",
+      "summary": "Create Contact Us page with inquiry form, location (Ajmer, Rajasthan), and contact details",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-29",
+      "summary": "Implement multi-page navigation with 7 pages: Home, About Us, Services, AMC Services, Filters & Spare Parts, Air Dryer Services, Contact Us",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-30",
+      "summary": "Add WhatsApp contact button for instant communication",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-31",
+      "summary": "Add call button for direct phone contact",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-32",
+      "summary": "Implement inquiry/contact form for customer inquiries",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-33",
+      "summary": "Apply clean professional industrial corporate design with white and dark blue color theme, modern layout, trust-building aesthetics, no flashy animations",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-34",
+      "summary": "Ensure mobile optimization and SEO-friendly structure",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "KPS Services Service Report",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

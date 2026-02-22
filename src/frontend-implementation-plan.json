@@ -1,0 +1,274 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Create professional corporate website for KPS Services & Equipment",
+  "requirements": [
+    {
+      "id": "REQ-17",
+      "summary": "Create Home page with company headline, overview, and target clients",
+      "acceptanceCriteria": [
+        "Home page displays 'Industrial Air Compressor Service Experts' as the main headline",
+        "Company overview section introduces KPS SERVICES & EQUIPMENT",
+        "Highlights 10+ years of experience in air end repair, overhauling, and AMC services",
+        "Lists target clients: cement, chemical, sortex, and manufacturing plants"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "create",
+          "description": "Create the corporate Home page component featuring the headline 'Industrial Air Compressor Service Experts', company overview introducing KPS SERVICES & EQUIPMENT as an industrial air compressor service and spare parts provider, highlighting 10+ years of experience, and listing target clients (cement, chemical, sortex, manufacturing industries). Use the generated hero image frontend/public/assets/generated/hero-compressor.dim_1920x800.png and facility image frontend/public/assets/generated/facility-interior.dim_1200x600.png as visual assets. Apply professional industrial design with white and dark blue color scheme consistent with the existing theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "summary": "Create About Us page with company details and expertise",
+      "acceptanceCriteria": [
+        "About Us page displays company name KPS SERVICES & EQUIPMENT",
+        "Shows location as Ajmer, Rajasthan, India",
+        "Describes business type as industrial air compressor service and spare parts provider",
+        "Highlights 10+ years of experience in air end repair, overhauling, and AMC services",
+        "Mentions expertise in serving cement, chemical, sortex, and manufacturing industries"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AboutUsPage.tsx",
+          "operation": "create",
+          "description": "Create About Us page component showcasing company name KPS SERVICES & EQUIPMENT, location Ajmer, Rajasthan, India, business type as industrial air compressor service and spare parts provider, 10+ years of experience, and expertise in serving target industries. Use professional layout consistent with industrial corporate design theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "summary": "Create Services page listing five main service offerings",
+      "acceptanceCriteria": [
+        "Services page lists Annual Maintenance Contract (AMC)",
+        "Includes Air End Repair & Overhauling service",
+        "Shows Compressor Breakdown Service",
+        "Displays Preventive Maintenance Supervision",
+        "Lists Spare Parts Supply service"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ServicesPage.tsx",
+          "operation": "create",
+          "description": "Create Services page component listing the five main service offerings: Annual Maintenance Contract (AMC), Air End Repair & Overhauling, Compressor Breakdown Service, Preventive Maintenance Supervision, and Spare Parts Supply. Use generated icons frontend/public/assets/generated/service-team-icon.dim_200x200.png, frontend/public/assets/generated/maintenance-icon.dim_200x200.png, and frontend/public/assets/generated/spare-parts-icon.dim_200x200.png to visually represent the services. Apply clean, professional grid layout."
+        }
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "summary": "Create dedicated AMC Services page with detailed contract information",
+      "acceptanceCriteria": [
+        "Separate AMC Services page exists",
+        "Page provides detailed information about Annual Maintenance Contract services"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AMCServicesPage.tsx",
+          "operation": "create",
+          "description": "Create AMC Services page component with detailed information about Annual Maintenance Contract offerings. Include benefits, coverage details, and service scope. Apply professional corporate design consistent with the rest of the site."
+        }
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "summary": "Create Filters & Spare Parts page showcasing OEM quality products",
+      "acceptanceCriteria": [
+        "Separate Filters & Spare Parts page exists for industrial compressor filters and consumables",
+        "Page clearly states OEM quality products",
+        "Lists air filter, oil filter, separator, and oil line filter",
+        "Highlights high performance, long life, reliable quality, and competitive pricing",
+        "Mentions suitability for Atlas Copco, ELGi, IR, and other major brands"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/FiltersSparePartsPage.tsx",
+          "operation": "create",
+          "description": "Create Filters & Spare Parts page showcasing industrial compressor filters and consumables supply. Clearly state OEM quality products including air filter, oil filter, separator, and oil line filter. Highlight high performance, long life, reliable quality, and competitive pricing. Mention suitability for Atlas Copco, ELGi, IR, and other major brands. Use generated product image frontend/public/assets/generated/filters-products.dim_800x600.png to showcase the filters and spare parts."
+        }
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "summary": "Create Air Dryer Services page for refrigerated dryer services",
+      "acceptanceCriteria": [
+        "Separate Air Dryer Services page exists for refrigerated air dryer services",
+        "Mentions professional dryer service team",
+        "Includes installation support",
+        "Lists maintenance and troubleshooting capabilities",
+        "Highlights moisture control solutions",
+        "Emphasizes reliable technical support"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/AirDryerServicesPage.tsx",
+          "operation": "create",
+          "description": "Create Air Dryer Services page for refrigerated air dryer and dryer service. Mention professional dryer service team, installation support, maintenance and troubleshooting, moisture control solutions, and reliable technical support. Use generated equipment image frontend/public/assets/generated/air-dryer-unit.dim_800x600.png to showcase the air dryer unit."
+        }
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "summary": "Create Contact Us page with location, contact details, and inquiry form",
+      "acceptanceCriteria": [
+        "Contact Us page displays location as Ajmer, Rajasthan, India",
+        "Shows contact phone number +91 7877878972",
+        "Displays email address mukesh.rathore1004@gmail.com",
+        "Includes an inquiry form for customer inquiries"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/ContactUsPage.tsx",
+          "operation": "create",
+          "description": "Create Contact Us page displaying location Ajmer, Rajasthan, India, contact phone +91 7877878972, and email mukesh.rathore1004@gmail.com. Include an inquiry form for customer inquiries with fields for name, email, phone, and message. Use shadcn/ui form components for consistent styling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "summary": "Implement multi-page navigation for all seven corporate pages",
+      "acceptanceCriteria": [
+        "Navigation menu provides links to all seven pages",
+        "Users can navigate between Home, About Us, Services, AMC Services, Filters & Spare Parts, Air Dryer Services, and Contact Us"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CorporateHeader.tsx",
+          "operation": "create",
+          "description": "Create CorporateHeader component with navigation menu providing links to all seven corporate pages: Home, About Us, Services, AMC Services, Filters & Spare Parts, Air Dryer Services, and Contact Us. Use responsive design with mobile hamburger menu. Apply white and dark blue color scheme. Include company logo from generated/kps-logo.dim_200x200.png and contact information."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add routes for the seven new corporate pages (Home at /, /about-us, /services, /amc-services, /filters-spare-parts, /air-dryer-services, /contact-us) alongside existing service report routes. Update router configuration to include CorporateHeader for corporate pages and maintain existing CompanyHeader for service report pages. Ensure proper route organization and navigation structure."
+        },
+        {
+          "path": "frontend/src/components/CorporateLayout.tsx",
+          "operation": "create",
+          "description": "Create CorporateLayout component that wraps corporate pages with CorporateHeader and a corporate-themed footer. This layout will be used for all seven corporate website pages to maintain consistent navigation and branding separate from the service report functionality."
+        }
+      ]
+    },
+    {
+      "id": "REQ-25",
+      "summary": "Add WhatsApp contact button for instant communication",
+      "acceptanceCriteria": [
+        "WhatsApp contact button is visible on the website",
+        "Button opens WhatsApp with the company's phone number +91 7877878972"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhatsAppButton.tsx",
+          "operation": "create",
+          "description": "Create a floating WhatsApp contact button component that opens WhatsApp with the company's phone number +91 7877878972 using the wa.me link format. Position it as a fixed floating action button in the bottom-right corner. Use WhatsApp green color (#25D366) for the button background and white icon. Ensure it's visible across all corporate pages."
+        },
+        {
+          "path": "frontend/src/components/CorporateLayout.tsx",
+          "operation": "modify",
+          "description": "Add WhatsAppButton component to CorporateLayout so it appears consistently across all corporate pages as a floating action button."
+        }
+      ]
+    },
+    {
+      "id": "REQ-26",
+      "summary": "Add call button for direct phone contact",
+      "acceptanceCriteria": [
+        "Call button is visible on the website",
+        "Button initiates a phone call to +91 7877878972 when clicked on mobile devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CallButton.tsx",
+          "operation": "create",
+          "description": "Create a floating call button component that initiates a phone call to +91 7877878972 using tel: protocol. Position it as a fixed floating action button in the bottom-right corner (stacked with WhatsApp button). Use dark blue color consistent with the corporate theme. Ensure it works on mobile devices and is visible across all corporate pages."
+        },
+        {
+          "path": "frontend/src/components/CorporateLayout.tsx",
+          "operation": "modify",
+          "description": "Add CallButton component to CorporateLayout, positioning it alongside the WhatsAppButton so both floating action buttons are accessible on all corporate pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-27",
+      "summary": "Apply clean, professional industrial corporate design theme",
+      "acceptanceCriteria": [
+        "Website uses white and dark blue as primary color scheme",
+        "Design is clean, professional, and corporate in style",
+        "Layout is modern and trust-building",
+        "No flashy animations are present",
+        "Overall tone is professional, trustworthy, and technical"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update CSS custom properties to emphasize white and dark blue color scheme for the corporate website sections. Ensure the industrial corporate look is maintained throughout with clean, professional styling. Keep existing service report styles intact. Add utility classes for corporate pages that enforce the white/dark blue palette and professional typography."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Update Tailwind configuration to include corporate-specific color variants emphasizing white and dark blue theme. Add custom utilities for professional industrial design elements. Ensure no flashy animation utilities are enabled for corporate sections while maintaining existing configuration for service report features."
+        }
+      ]
+    },
+    {
+      "id": "REQ-28",
+      "summary": "Ensure mobile optimization with responsive design",
+      "acceptanceCriteria": [
+        "All pages are responsive and display properly on mobile devices",
+        "Navigation works correctly on mobile screens",
+        "Forms and buttons are accessible on mobile devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/CorporateHeader.tsx",
+          "operation": "modify",
+          "description": "Ensure CorporateHeader includes responsive mobile navigation with hamburger menu that collapses on small screens. Test navigation links work correctly on mobile viewports. Use Tailwind responsive utilities (sm:, md:, lg:) to adapt layout."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Add responsive design utilities to Home page layout ensuring proper display on mobile devices. Use responsive grid/flex layouts, adjust image sizes for mobile, and ensure touch-friendly spacing. Apply Tailwind breakpoint utilities for mobile-first design."
+        },
+        {
+          "path": "frontend/src/pages/ContactUsPage.tsx",
+          "operation": "modify",
+          "description": "Ensure Contact Us page inquiry form is mobile-optimized with proper input sizing, touch-friendly buttons, and responsive layout. Test form submission works correctly on mobile devices."
+        }
+      ]
+    },
+    {
+      "id": "REQ-29",
+      "summary": "Implement SEO-friendly structure with proper meta tags and semantic HTML",
+      "acceptanceCriteria": [
+        "Pages use proper heading hierarchy (h1, h2, h3)",
+        "Semantic HTML elements are used appropriately",
+        "Meta tags are present for SEO optimization"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Update HTML title to 'KPS Services & Equipment - Industrial Air Compressor Service Experts'. Add meta description tag highlighting the company's services and location. Include meta keywords for SEO (air compressor service, AMC, spare parts, Ajmer, Rajasthan). Add Open Graph meta tags for social sharing."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "modify",
+          "description": "Ensure proper heading hierarchy with h1 for main headline 'Industrial Air Compressor Service Experts', h2 for section titles, and h3 for subsections. Use semantic HTML elements (header, main, section, article, aside) appropriately. Add descriptive alt text for all images referencing generated assets."
+        },
+        {
+          "path": "frontend/src/pages/AboutUsPage.tsx",
+          "operation": "modify",
+          "description": "Apply proper heading hierarchy (h1 for page title, h2 for sections). Use semantic HTML elements (section, article) for content structure. Ensure accessibility with proper ARIA labels where needed."
+        },
+        {
+          "path": "frontend/src/pages/ServicesPage.tsx",
+          "operation": "modify",
+          "description": "Structure page with proper heading hierarchy and semantic HTML. Use article or section elements for each service listing. Add descriptive alt text for service icons referencing generated assets frontend/public/assets/generated/service-team-icon.dim_200x200.png, frontend/public/assets/generated/maintenance-icon.dim_200x200.png, and frontend/public/assets/generated/spare-parts-icon.dim_200x200.png."
+        }
+      ]
+    }
+  ]
+}

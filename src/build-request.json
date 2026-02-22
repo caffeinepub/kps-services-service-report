@@ -1,0 +1,287 @@
+{
+  "kind": "build_request",
+  "title": "Create professional corporate website for KPS Services & Equipment",
+  "projectName": "KPS Services",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-17",
+      "text": "Create a Home page featuring the headline 'Industrial Air Compressor Service Experts', company overview introducing KPS SERVICES & EQUIPMENT as an industrial air compressor service and spare parts provider, highlighting 10+ years of experience in air end repair, overhauling and AMC services, and target clients including cement plants, chemical plants, sortex plants, and manufacturing industries",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Strong homepage headline: 'Industrial Air Compressor Service Experts'",
+          "10+ Years of experience in Air End Repair, Overhauling and AMC Services",
+          "Target Clients: Cement Plants, Chemical Plants, Sortex Plants, Manufacturing Industries"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Home page displays 'Industrial Air Compressor Service Experts' as the main headline",
+        "Company overview section introduces KPS SERVICES & EQUIPMENT",
+        "Highlights 10+ years of experience in air end repair, overhauling, and AMC services",
+        "Lists target clients: cement, chemical, sortex, and manufacturing plants"
+      ]
+    },
+    {
+      "id": "REQ-18",
+      "text": "Create an About Us page showcasing company name KPS SERVICES & EQUIPMENT, location Ajmer, Rajasthan, India, business type as industrial air compressor service and spare parts provider, 10+ years of experience, and expertise in serving cement, chemical, sortex, and manufacturing industries",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Company Name: KPS SERVICES & EQUIPMENT",
+          "Location: Ajmer, Rajasthan, India",
+          "Business Type: Industrial Air Compressor Service & Spare Parts Provider",
+          "Experience: 10+ Years of experience in Air End Repair, Overhauling and AMC Services"
+        ]
+      },
+      "acceptanceCriteria": [
+        "About Us page displays company name KPS SERVICES & EQUIPMENT",
+        "Shows location as Ajmer, Rajasthan, India",
+        "Describes business type as industrial air compressor service and spare parts provider",
+        "Highlights 10+ years of experience in air end repair, overhauling, and AMC services",
+        "Mentions expertise in serving cement, chemical, sortex, and manufacturing industries"
+      ]
+    },
+    {
+      "id": "REQ-19",
+      "text": "Create a Services page listing the five main service offerings: Annual Maintenance Contract (AMC), Air End Repair & Overhauling, Compressor Breakdown Service, Preventive Maintenance Supervision, and Spare Parts Supply",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Main Services: - Annual Maintenance Contract (AMC) - Air End Repair & Overhauling - Compressor Breakdown Service - Preventive Maintenance Supervision - Spare Parts Supply"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Services page lists Annual Maintenance Contract (AMC)",
+        "Includes Air End Repair & Overhauling service",
+        "Shows Compressor Breakdown Service",
+        "Displays Preventive Maintenance Supervision",
+        "Lists Spare Parts Supply service"
+      ]
+    },
+    {
+      "id": "REQ-20",
+      "text": "Create a dedicated AMC Services page with detailed information about Annual Maintenance Contract offerings",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "4. AMC Services"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Separate AMC Services page exists",
+        "Page provides detailed information about Annual Maintenance Contract services"
+      ]
+    },
+    {
+      "id": "REQ-21",
+      "text": "Create a Filters & Spare Parts page showcasing industrial compressor filters and consumables supply, clearly mentioning OEM quality products including air filter, oil filter, separator, and oil line filter, highlighting high performance, long life, reliable quality, and competitive pricing, suitable for Atlas Copco, ELGi, IR, and other major brands",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Add One Separate Page for: Industrial Compressor Filters & Consumables Supply",
+          "We supply best OEM quality: - Air Filter - Oil Filter - Separator - Oil Line Filter",
+          "Highlight: High performance Long life Reliable quality Competitive pricing Suitable for Atlas Copco, ELGi, IR and other major brands"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Separate Filters & Spare Parts page exists for industrial compressor filters and consumables",
+        "Page clearly states OEM quality products",
+        "Lists air filter, oil filter, separator, and oil line filter",
+        "Highlights high performance, long life, reliable quality, and competitive pricing",
+        "Mentions suitability for Atlas Copco, ELGi, IR, and other major brands"
+      ]
+    },
+    {
+      "id": "REQ-22",
+      "text": "Create an Air Dryer Services page for refrigerated air dryer and dryer service, mentioning professional dryer service team, installation support, maintenance and troubleshooting, moisture control solutions, and reliable technical support",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Add One Separate Page for: Refrigerated Air Dryer & Dryer Service",
+          "Mention: - Professional dryer service team - Installation support - Maintenance & troubleshooting - Moisture control solutions - Reliable technical support"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Separate Air Dryer Services page exists for refrigerated air dryer services",
+        "Mentions professional dryer service team",
+        "Includes installation support",
+        "Lists maintenance and troubleshooting capabilities",
+        "Highlights moisture control solutions",
+        "Emphasizes reliable technical support"
+      ]
+    },
+    {
+      "id": "REQ-23",
+      "text": "Create a Contact Us page displaying location Ajmer, Rajasthan, India, contact phone +91 7877878972, email mukesh.rathore1004@gmail.com, and an inquiry form for customer inquiries",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "7. Contact Us",
+          "Location: Ajmer, Rajasthan, India",
+          "contact phone '+91 7877878972', and email 'mukesh.rathore1004@gmail.com'",
+          "Inquiry form"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Contact Us page displays location as Ajmer, Rajasthan, India",
+        "Shows contact phone number +91 7877878972",
+        "Displays email address mukesh.rathore1004@gmail.com",
+        "Includes an inquiry form for customer inquiries"
+      ]
+    },
+    {
+      "id": "REQ-24",
+      "text": "Implement multi-page navigation enabling access to all seven pages: Home, About Us, Services, AMC Services, Filters & Spare Parts, Air Dryer Services, and Contact Us",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Pages Required: 1. Home 2. About Us 3. Services 4. AMC Services 5. Filters & Spare Parts 6. Air Dryer Services 7. Contact Us"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Navigation menu provides links to all seven pages",
+        "Users can navigate between Home, About Us, Services, AMC Services, Filters & Spare Parts, Air Dryer Services, and Contact Us"
+      ]
+    },
+    {
+      "id": "REQ-25",
+      "text": "Add a WhatsApp contact button enabling instant communication with the company at phone number +91 7877878972",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Add: - WhatsApp contact button"
+        ]
+      },
+      "acceptanceCriteria": [
+        "WhatsApp contact button is visible on the website",
+        "Button opens WhatsApp with the company's phone number +91 7877878972"
+      ]
+    },
+    {
+      "id": "REQ-26",
+      "text": "Add a call button for direct phone contact to +91 7877878972",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Add: - Call button"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Call button is visible on the website",
+        "Button initiates a phone call to +91 7877878972 when clicked on mobile devices"
+      ]
+    },
+    {
+      "id": "REQ-27",
+      "text": "Apply a clean, professional industrial corporate design theme with white and dark blue color scheme, modern layout, trust-building aesthetics, and no flashy animations throughout the entire website",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Design Style: Clean, professional, industrial corporate look. Use white and dark blue color theme. Modern layout. Trust-building design. No flashy animations.",
+          "Tone: Professional, trustworthy, technical, corporate"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Website uses white and dark blue as primary color scheme",
+        "Design is clean, professional, and corporate in style",
+        "Layout is modern and trust-building",
+        "No flashy animations are present",
+        "Overall tone is professional, trustworthy, and technical"
+      ]
+    },
+    {
+      "id": "REQ-28",
+      "text": "Ensure the entire website is mobile optimized with responsive design for all screen sizes",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Mobile optimized"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All pages are responsive and display properly on mobile devices",
+        "Navigation works correctly on mobile screens",
+        "Forms and buttons are accessible on mobile devices"
+      ]
+    },
+    {
+      "id": "REQ-29",
+      "text": "Implement SEO-friendly structure with proper meta tags, headings hierarchy, and semantic HTML throughout the website",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "SEO friendly"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Pages use proper heading hierarchy (h1, h2, h3)",
+        "Semantic HTML elements are used appropriately",
+        "Meta tags are present for SEO optimization"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use white and dark blue color theme only (no other colors unless specifically needed)",
+    "No flashy animations or excessive motion effects",
+    "Frontend paths in frontend.immutablePaths are read-only and must not be edited"
+  ],
+  "nonGoals": [
+    "Service report creation functionality (already exists in current app)",
+    "Backend data storage for the new corporate website pages",
+    "E-commerce or online payment features",
+    "User authentication or login system for the corporate website",
+    "Real-time chat or WebSocket features"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Professional industrial air compressor photograph for hero section, clean industrial background, high quality (hero-compressor.dim_1920x800.png)",
+      "Industrial facility interior showing compressor equipment in operation, modern industrial setting (facility-interior.dim_1200x600.png)",
+      "Close-up photograph of air compressor filters and spare parts, professional product photography style (filters-products.dim_800x600.png)",
+      "Refrigerated air dryer unit photograph, modern industrial equipment on white background (air-dryer-unit.dim_800x600.png)",
+      "Industrial service team icon illustration, professional corporate style with dark blue accent (service-team-icon.dim_200x200.png)",
+      "Maintenance tools and equipment icon illustration, industrial style with dark blue (maintenance-icon.dim_200x200.png)",
+      "Spare parts icon illustration, gear and components design in dark blue (spare-parts-icon.dim_200x200.png)"
+    ],
+    "edits": []
+  }
+}
